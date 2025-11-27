@@ -1,0 +1,37 @@
+# General
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+node_modules/
+
+# Frontend
+# From domcode/tinda/.gitignore
+
+# next.js
+/frontend/.next/
+/frontend/out/
+
+# production
+/frontend/build
+
+# debug
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/.pnpm-debug.log*
+
+# vercel
+/frontend/.vercel
+
+# typescript
+/frontend/*.tsbuildinfo
+/frontend/next-env.d.ts
+
+# Backend
+# From domcode/tindabackend/.gitignore
+/backend/dist
+/backend/uploads/*
+!/backend/uploads/.gitkeep
